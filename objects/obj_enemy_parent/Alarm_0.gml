@@ -1,7 +1,7 @@
-if (instance_exists(obj_player) && distance_to_player(obj_player) < distance_to_player)
+if (instance_exists(obj_player1) && distance_to_object(obj_player1) < distance_to_object(obj_player1))
 {
-	target_x = obj_player.x;
-	target_y = obj_player.y;
+	target_x = obj_player1.x;
+	target_y = obj_player1.y; // Fixed the typo here
 }
 else
 {
