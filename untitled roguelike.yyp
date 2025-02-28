@@ -49,6 +49,7 @@
     {"id":{"name":"playeridle","path":"sprites/playeridle/playeridle.yy",},},
     {"id":{"name":"playerwalk_left","path":"sprites/playerwalk_left/playerwalk_left.yy",},},
     {"id":{"name":"playerwalk_right","path":"sprites/playerwalk_right/playerwalk_right.yy",},},
+    {"id":{"name":"spr_boss_down","path":"sprites/spr_boss_down/spr_boss_down.yy",},},
     {"id":{"name":"spr_heart_full","path":"sprites/spr_heart_full/spr_heart_full.yy",},},
     {"id":{"name":"spr_heart_half","path":"sprites/spr_heart_half/spr_heart_half.yy",},},
     {"id":{"name":"spr_player_down","path":"sprites/spr_player_down/spr_player_down.yy",},},
