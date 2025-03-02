@@ -30,7 +30,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_heart_full",
+    "path":"sprites/spr_heart_full/spr_heart_full.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }
