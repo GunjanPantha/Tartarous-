@@ -1,3 +1,11 @@
-
-speed = 0.5; //speed of the boss
-direction_facing = "down"; //default direction
+speed = 0.5; // speed of the boss
+direction_facing = "down"; // default direction
+attack_timer = 0;
+attack_duration = 60; // 1 second
+vun_duration = 180; // 3 seconds vulnerability period
+move_interval = 300; // 5 seconds
+move_timer = 0;
+attacking = false;
+vulnerable = false;
+vun_timer = 0;
+attack_range = 25; // 25-pixel radius
