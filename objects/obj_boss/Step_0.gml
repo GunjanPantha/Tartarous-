@@ -16,17 +16,17 @@ if (instance_exists(obj_player1)) {
         if (vun_timer >= vun_duration) {
             vulnerable = false;
             vun_timer = 0;
-            speed = 0.5; // Resume movement
+            speed = 0.5; //resume movement
         }
     } else {
         move_timer++;
         if (move_timer >= move_interval) {
             if (distance_to_player <= attack_range) {
-                obj_heart_system.lose_heart(); // Reduce player's heart
+                obj_heart_system.lose_heart(); //reduce player's heart
             }
             attacking = true;
             move_timer = 0;
-            speed = 0; // Stop moving while attacking
+            speed = 0; //stop moving while attacking
             sprite_index = spr_boss_attacking;
         } else {
             move_towards_point(player_x, player_y, speed);
