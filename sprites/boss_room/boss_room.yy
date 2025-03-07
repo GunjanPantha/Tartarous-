@@ -1,8 +1,8 @@
 {
   "$GMSprite":"",
   "%Name":"boss_room",
-  "bboxMode":0,
-  "bbox_bottom":299,
+  "bboxMode":2,
+  "bbox_bottom":72,
   "bbox_left":0,
   "bbox_right":299,
   "bbox_top":0,
