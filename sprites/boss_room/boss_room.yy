@@ -25,7 +25,7 @@
   "nineSlice":{
     "$GMNineSliceData":"",
     "bottom":0,
-    "enabled":false,
+    "enabled":true,
     "guideColour":[4294902015,4294902015,4294902015,4294902015,],
     "highlightColour":1728023040,
     "highlightStyle":0,
@@ -40,7 +40,7 @@
       0,
       0,
     ],
-    "top":0,
+    "top":61,
   },
   "origin":9,
   "parent":{
