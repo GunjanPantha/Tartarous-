@@ -50,6 +50,7 @@
     {"id":{"name":"backup","path":"sprites/backup/backup.yy",},},
     {"id":{"name":"boss_room","path":"sprites/boss_room/boss_room.yy",},},
     {"id":{"name":"hpempty","path":"sprites/hpempty/hpempty.yy",},},
+    {"id":{"name":"minion_room","path":"sprites/minion_room/minion_room.yy",},},
     {"id":{"name":"playeridle","path":"sprites/playeridle/playeridle.yy",},},
     {"id":{"name":"playerwalk_left","path":"sprites/playerwalk_left/playerwalk_left.yy",},},
     {"id":{"name":"playerwalk_right","path":"sprites/playerwalk_right/playerwalk_right.yy",},},
