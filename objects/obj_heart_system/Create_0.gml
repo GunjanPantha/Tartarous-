@@ -20,5 +20,8 @@ function lose_heart() {
         if (instance_exists(obj_boss)) {
             instance_destroy(obj_boss);
         }
+        if (instance_exists(obj_enemy_heart)) {
+            instance_destroy(obj_enemy_heart);
+        }
     }
 }
