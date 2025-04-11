@@ -1,4 +1,4 @@
-if (!game_over) {
+	if (!game_over) {
     //draw hearts
     var xx = room_width - heart_width;
     var yy = 0;

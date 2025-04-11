@@ -26,7 +26,17 @@ if (instance_exists(obj_player1)) {
             attacking = true;
             sprite_index = spr_boss_attacking;
             obj_heart_system.lose_heart(); // Damage the player
-        } else {
+  
+  
+ 
+ 
+ 
+  
+  
+  
+  
+  
+      } else {
             // Only move if NOT attacking
             move_timer++;
             if (move_timer >= move_interval) {
