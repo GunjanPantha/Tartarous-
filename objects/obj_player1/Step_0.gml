@@ -60,6 +60,10 @@ if (is_attacking) {
     xspd = (right_key - left_key) * move_spd;
     yspd = (down_key - up_key) * move_spd;
 
+if (xspd != 0 && yspd != 0) {
+    xspd *= 0.7071;
+    yspd *= 0.7071;
+}
     // Direction
     mask_index = sprite[DOWN];
 
