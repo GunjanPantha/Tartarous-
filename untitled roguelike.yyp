@@ -54,6 +54,7 @@
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"scr_macros","path":"scripts/scr_macros/scr_macros.yy",},},
     {"id":{"name":"backup","path":"sprites/backup/backup.yy",},},
+    {"id":{"name":"boss_new","path":"sprites/boss_new/boss_new.yy",},},
     {"id":{"name":"boss_room","path":"sprites/boss_room/boss_room.yy",},},
     {"id":{"name":"hpempty","path":"sprites/hpempty/hpempty.yy",},},
     {"id":{"name":"minion_room","path":"sprites/minion_room/minion_room.yy",},},

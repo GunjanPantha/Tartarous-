@@ -1,15 +1,14 @@
-// Input
 right_key = keyboard_check(vk_right);
 up_key = keyboard_check(vk_up);
 left_key = keyboard_check(vk_left);
 down_key = keyboard_check(vk_down);
 
-// Attack
+//attack
 if (!is_attacking && keyboard_check_pressed(vk_space)) {
     is_attacking = true;
     attack_timer = attack_duration;
 
-    // Slash position
+    //slash position
     var slash_x = x;
     var slash_y = y;
     var slash_sprite;
@@ -18,7 +17,7 @@ if (!is_attacking && keyboard_check_pressed(vk_space)) {
     case UP:
         slash_sprite = spr_slash_up;
         slash_x = x;
-        slash_y = y - 15 - 10; // Half player height + half slash height
+        slash_y = y - 15 - 10; //half player height + half slash height
         break;
 
     case DOWN:
@@ -29,7 +28,7 @@ if (!is_attacking && keyboard_check_pressed(vk_space)) {
 
     case LEFT:
         slash_sprite = spr_slash_left;
-        slash_x = x - 10 - 12; // Half player width + half slash width
+        slash_x = x - 10 - 12; //half player width + half slash width
         slash_y = y;
         break;
 
@@ -45,22 +44,22 @@ if (!is_attacking && keyboard_check_pressed(vk_space)) {
     slash.sprite_index = slash_sprite;
 }
 
-// While attacking: countdown
+//while attacking: countdown
 if (is_attacking) {
     attack_timer--;
     if (attack_timer <= 0) {
         is_attacking = false;
     }
 
-    // No movement during attack
+    //no movement during attack
     xspd = 0;
     yspd = 0;
 } else {
-    // Get speed from keys
+    //get speed from keys
     xspd = (right_key - left_key) * move_spd;
     yspd = (down_key - up_key) * move_spd;
 
-    // Direction
+    
     mask_index = sprite[DOWN];
 
     if (yspd == 0) {
@@ -79,18 +78,18 @@ if (is_attacking) {
     if (yspd < 0 && face == DOWN) face = UP;
 }
 
-// Apply sprite
+//apply sprite
 sprite_index = sprite[face];
 
-// Collisions
+//collisions
 if (place_meeting(x + xspd, y, obj_wall)) xspd = 0;
 if (place_meeting(x, y + yspd, obj_wall)) yspd = 0;
 
-// Move
+//move
 x += xspd;
 y += yspd;
 
-// Animate
+//animate
 if (xspd == 0 && yspd == 0 && !is_attacking) {
     image_index = 0;
 }
