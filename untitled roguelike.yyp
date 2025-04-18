@@ -37,7 +37,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.13.0.190",
+    "IDEVersion":"2024.13.1.193",
   },
   "name":"untitled roguelike",
   "resources":[
@@ -48,9 +48,10 @@
     {"id":{"name":"obj_heart_system","path":"objects/obj_heart_system/obj_heart_system.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
     {"id":{"name":"obj_player1","path":"objects/obj_player1/obj_player1.yy",},},
-    {"id":{"name":"obj_teleport","path":"objects/obj_teleport/obj_teleport.yy",},},
     {"id":{"name":"obj_wall","path":"objects/obj_wall/obj_wall.yy",},},
+    {"id":{"name":"obj_warp","path":"objects/obj_warp/obj_warp.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"Room2","path":"rooms/Room2/Room2.yy",},},
     {"id":{"name":"scr_macros","path":"scripts/scr_macros/scr_macros.yy",},},
     {"id":{"name":"backup","path":"sprites/backup/backup.yy",},},
     {"id":{"name":"boss_room","path":"sprites/boss_room/boss_room.yy",},},
@@ -82,12 +83,17 @@
     {"id":{"name":"spr_slash_right","path":"sprites/spr_slash_right/spr_slash_right.yy",},},
     {"id":{"name":"spr_slash_up","path":"sprites/spr_slash_up/spr_slash_up.yy",},},
     {"id":{"name":"spr_wall","path":"sprites/spr_wall/spr_wall.yy",},},
+    {"id":{"name":"spr_warp","path":"sprites/spr_warp/spr_warp.yy",},},
     {"id":{"name":"Sprite25","path":"sprites/Sprite25/Sprite25.yy",},},
+    {"id":{"name":"Sprite33","path":"sprites/Sprite33/Sprite33.yy",},},
+    {"id":{"name":"Sprite34","path":"sprites/Sprite34/Sprite34.yy",},},
+    {"id":{"name":"Sprite35","path":"sprites/Sprite35/Sprite35.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
     {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"Room2","path":"rooms/Room2/Room2.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
