@@ -12,4 +12,4 @@ face = DOWN;
 
 is_attacking = false;
 attack_timer = 0;
-attack_duration = room_speed / 6; // ~10 fps x 3 frames = 18 steps
+attack_duration = room_speed / 6; 
