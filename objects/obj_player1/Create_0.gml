@@ -13,3 +13,4 @@ face = DOWN;
 is_attacking = false;
 attack_timer = 0;
 attack_duration = room_speed / 6; 
+

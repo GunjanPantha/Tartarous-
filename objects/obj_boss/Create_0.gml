@@ -15,3 +15,5 @@ attack_cooldown_timer = 0;
 next_attack_time = irandom_range(120, 480); // 2–8 sec
 
 attack_range = 25;
+
+global.boss_dead = false;

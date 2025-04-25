@@ -3,17 +3,6 @@ if (instance_exists(obj_player1)) {
     var player_y = obj_player1.y;
     var distance_to_player = point_distance(x, y, player_x, player_y);
 
-    // Touch-triggered attack
-    if (place_meeting(x, y, obj_player1) && !attacking && !vulnerable) {
-        attacking = true;
-        sprite_index = spr_boss_attacking;
-        speed = 0;
-        attack_timer = 0;
-
-        if (distance_to_player <= 30) {
-            obj_heart_system.lose_heart();
-        }
-    }
 
     if (attacking) {
         attack_timer++;
@@ -55,7 +44,7 @@ if (instance_exists(obj_player1)) {
         attack_cooldown_timer++;
         if (attack_cooldown_timer >= next_attack_time) {
             attacking = true;
-            sprite_index = spr_boss_attacking;
+            sprite_index = spr_boss_attack_right;
             speed = 0;
             attack_timer = 0;
 
@@ -64,18 +53,11 @@ if (instance_exists(obj_player1)) {
             }
         }
 
-        // Fallback: attack if within range
-        if (distance_to_player <= attack_range) {
-            attacking = true;
-            sprite_index = spr_boss_attacking;
-            speed = 0;
-            attack_timer = 0;
-
-            if (distance_to_player <= 30) {
-                obj_heart_system.lose_heart();
-            }
-        }
     }
 } else {
     speed = 0;
+}
+
+if (health <= 0 && !global.boss_dead) {
+	global.boss_dead = true
 }
