@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"lose_heart",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"lose_heart",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
