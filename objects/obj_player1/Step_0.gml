@@ -2,6 +2,7 @@ right_key = keyboard_check(vk_right);
 up_key = keyboard_check(vk_up);
 left_key = keyboard_check(vk_left);
 down_key = keyboard_check(vk_down);
+var boss = instance_find(obj_Boss, 0);
 
 //attack
 if (!is_attacking && keyboard_check_pressed(vk_space)) {
@@ -93,3 +94,12 @@ y += yspd;
 if (xspd == 0 && yspd == 0 && !is_attacking) {
     image_index = 0;
 }
+
+if (boss != noone && boss.health <= 0) {
+	if (up_key) {
+		x = obj_warp.dest_x;
+		y = obj_warp.dest_y;
+	}
+}
+
+
