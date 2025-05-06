@@ -18,3 +18,7 @@ attack_range = shield_radius;
 shield = instance_create_layer(x, y, layer, obj_boss_shield);
 shield.boss = id;
 shield.shield_radius = shield_radius;
+
+if (!variable_global_exists("boss_dead")) {
+    global.boss_dead = false;
+}
