@@ -20,3 +20,12 @@ states = {
 }
 
 state = states. idle;
+
+
+
+
+// initialize movement behavior
+speed = 0.5;
+move_timer = irandom_range(60, 120);
+is_moving = true;
+move_dir = choose(0, 90, 180, 270); // direction in degrees
