@@ -1,4 +1,4 @@
-show_debug_message("Collided with player"); // for testing
+//show_debug_message("Collided with player"); // for testing
 
 var heart_system = instance_find(obj_heart_system, 0);
 if (instance_exists(heart_system)) {
