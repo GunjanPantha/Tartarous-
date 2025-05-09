@@ -61,6 +61,3 @@
 	    speed = 0;
 	}
 
-if (health <= 0 && !global.boss_dead) {
-	global.boss_dead = true
-}
