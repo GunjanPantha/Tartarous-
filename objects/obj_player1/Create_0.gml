@@ -18,3 +18,9 @@ attack_duration = room_speed / 6;
 invincible = false; // Is player invincible?
 invincible_timer = 0; // Timer for how long invincible
 invincible_duration = 60; // 60 frames = 1 second at 60fps
+
+if (room == Room3) {
+    x = 210;
+    y = 260;
+}
+
