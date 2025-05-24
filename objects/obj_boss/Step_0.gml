@@ -52,6 +52,7 @@
 	                var heart_system = instance_find(obj_heart_system, 0);
 					if (instance_exists(heart_system)) {
 					    scr_lose_heart(heart_system);
+						audio_play_sound(snd_playerhurt, 1, false);
 					}
 	            }
 	        }

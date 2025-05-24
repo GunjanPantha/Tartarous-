@@ -7,6 +7,8 @@ var heart_inst = instance_find(obj_enemy_heart, 0);
 if (heart_inst != noone) {
     with (heart_inst) {
         hearts -= dmg;
+		
+		audio_play_sound(snd_bosshurt, 1, false);
         
    
         if (hearts <= 0) {
