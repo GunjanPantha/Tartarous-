@@ -7,6 +7,7 @@ var down_key = keyboard_check(vk_down);
 // 2. Handle attacking
 if (!is_attacking && keyboard_check_pressed(vk_space)) {
     is_attacking = true;
+	audio_play_sound(snd_swing, 1, false); 
     attack_timer = attack_duration;
 
     var slash_x = x;

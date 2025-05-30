@@ -1,12 +1,15 @@
-
-
-if (global.boss_dead) {
+if (instance_exists(obj_boss)) {
+    exit; 
+}
+else{
+	if (global.boss_dead) {
     room_goto(targetRoom);
     if (instance_exists(obj_player1)) {
         obj_player1.x = targetX;
         obj_player1.y = targetY;
     }
-} else {
+} 
+else {
     // Create a popup message that will disappear
     // First, calculate the size of the popup
     var message = "You need to defeat the boss first";
@@ -57,6 +60,7 @@ if (global.boss_dead) {
     
     // Set the timer when you first show the popup
     popup_timer = room_speed * 3; // Show for 3 seconds
+}
 }
 
 
