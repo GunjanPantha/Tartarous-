@@ -13,6 +13,7 @@ if (instance_exists(target)) {
 
         if (instance_exists(obj_player1)) instance_destroy(obj_player1);
         if (instance_exists(obj_boss)) instance_destroy(obj_boss);
+		if (instance_exists(obj_hp_drop)) instance_destroy(obj_hp_drop);
         if (instance_exists(obj_enemy_heart)) instance_destroy(obj_enemy_heart);
     }
 }

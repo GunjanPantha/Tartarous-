@@ -1,9 +1,4 @@
-var targetRoom, targetX, targetY;
+targetX = 320; // target teleport coordinates
+targetY = 240;
 active = false;
-//popup_timer = 0;
-    //if (popup_timer > 0) {
-      //  popup_timer -= 1;
-     //   if (popup_timer <= 0) {
-            // Reset any necessary variables
-       // }
-
+popup_timer = 0;

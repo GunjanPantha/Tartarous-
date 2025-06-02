@@ -1,15 +1,26 @@
-// Stop current music (optional)
-audio_stop_all();
+var new_music = noone;
 
-// Play different music depending on the room
 switch (room) {
     case rm_title:
-        audio_play_sound(snd_menu, 1, true);
+        new_music = snd_menu;
         break;
     case Room1:
-        audio_play_sound(snd_dungeon, 1, true);
+        new_music = snd_dungeon;
         break;
     case Room3:
-        audio_play_sound(snd_hub, 1, true);
+        new_music = snd_hub;
         break;
+	case Room4:
+		new_music = snd_dungeon;
+		break;
+}
+
+// Only switch if new_music is valid and different
+if (new_music != noone && global.current_music != new_music) {
+    if (global.current_music != noone) {
+        audio_stop_sound(global.current_music);
+    }
+
+    global.current_music = new_music;
+    audio_play_sound(global.current_music, 1, true);
 }

@@ -48,7 +48,7 @@
 	            speed = 0;
 	            attack_timer = 0;
 
-	            if (distance_to_player <= attack_range) {
+	            if (distance_to_player <= attack_range && vulnerable) {
 	                var heart_system = instance_find(obj_heart_system, 0);
 					if (instance_exists(heart_system)) {
 					    scr_lose_heart(heart_system);
